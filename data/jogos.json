@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-11-30T19:10:49.145Z",
+  "atualizado": "2026-12-01T14:11:44.357Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -254,7 +254,7 @@
       "fora": "Severfintas",
       "emCasa": true,
       "adversario": "Severfintas",
-      "resultado": null,
+      "resultado": "4-1",
       "local": "Campo Dr. Pequito Rebelo",
       "origem": "fpf",
       "localidade": "Anadia"

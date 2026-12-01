@@ -1,12 +1,23 @@
 {
-  "atualizado": "2026-11-30T19:10:49.145Z",
+  "atualizado": "2026-12-01T14:11:44.357Z",
   "equipas": {
     "A": {
       "jornada": 10,
-      "completa": false,
+      "completa": true,
       "linhas": [
         {
           "pos": 1,
+          "equipa": "Anadia FC",
+          "j": 9,
+          "v": 8,
+          "e": 0,
+          "d": 1,
+          "gm": 40,
+          "gs": 7,
+          "pts": 24
+        },
+        {
+          "pos": 2,
           "equipa": "AD Taboeira \"B\"",
           "j": 9,
           "v": 8,
@@ -17,7 +28,7 @@
           "pts": 24
         },
         {
-          "pos": 2,
+          "pos": 3,
           "equipa": "Recreio Desp. Águeda",
           "j": 10,
           "v": 7,
@@ -28,25 +39,14 @@
           "pts": 22
         },
         {
-          "pos": 3,
-          "equipa": "Anadia FC",
-          "j": 8,
-          "v": 7,
-          "e": 0,
-          "d": 1,
-          "gm": 36,
-          "gs": 6,
-          "pts": 21
-        },
-        {
           "pos": 4,
           "equipa": "Severfintas",
-          "j": 9,
+          "j": 10,
           "v": 6,
           "e": 1,
-          "d": 2,
-          "gm": 32,
-          "gs": 7,
+          "d": 3,
+          "gm": 33,
+          "gs": 11,
           "pts": 19
         },
         {
@@ -62,6 +62,17 @@
         },
         {
           "pos": 6,
+          "equipa": "CD Estarreja",
+          "j": 10,
+          "v": 5,
+          "e": 1,
+          "d": 4,
+          "gm": 29,
+          "gs": 26,
+          "pts": 16
+        },
+        {
+          "pos": 7,
           "equipa": "Juveforce - ADC Ponte Vagos",
           "j": 9,
           "v": 4,
@@ -72,18 +83,18 @@
           "pts": 14
         },
         {
-          "pos": 7,
-          "equipa": "CD Estarreja",
+          "pos": 8,
+          "equipa": "AD Valonguense",
           "j": 9,
           "v": 4,
           "e": 1,
           "d": 4,
-          "gm": 25,
-          "gs": 25,
+          "gm": 13,
+          "gs": 20,
           "pts": 13
         },
         {
-          "pos": 8,
+          "pos": 9,
           "equipa": "GD Gafanha \"B\"",
           "j": 10,
           "v": 4,
@@ -94,36 +105,25 @@
           "pts": 12
         },
         {
-          "pos": 9,
+          "pos": 10,
           "equipa": "GDR Soutelo",
-          "j": 9,
+          "j": 10,
           "v": 4,
           "e": 0,
-          "d": 5,
-          "gm": 35,
-          "gs": 29,
+          "d": 6,
+          "gm": 37,
+          "gs": 35,
           "pts": 12
         },
         {
-          "pos": 10,
-          "equipa": "AA Avanca",
-          "j": 8,
-          "v": 3,
-          "e": 1,
-          "d": 4,
-          "gm": 9,
-          "gs": 17,
-          "pts": 10
-        },
-        {
           "pos": 11,
-          "equipa": "AD Valonguense",
-          "j": 8,
+          "equipa": "AA Avanca",
+          "j": 9,
           "v": 3,
           "e": 1,
-          "d": 4,
-          "gm": 7,
-          "gs": 18,
+          "d": 5,
+          "gm": 10,
+          "gs": 21,
           "pts": 10
         },
         {
