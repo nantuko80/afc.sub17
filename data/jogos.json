@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-12-01T14:11:44.357Z",
+  "atualizado": "2026-12-02T13:48:25.048Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -269,7 +269,7 @@
       "fora": "CD Luso",
       "emCasa": true,
       "adversario": "CD Luso",
-      "resultado": null,
+      "resultado": "6-0",
       "local": "Campo Dr. Pequito Rebelo",
       "origem": "fpf",
       "localidade": "Anadia"
