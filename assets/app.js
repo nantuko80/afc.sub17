@@ -618,8 +618,8 @@ async function iniciar() {
   try {
     const [r, e, c, cl, rs] = await Promise.all([
       fetch('data/jogos.json', { cache: 'no-cache' }),
-      fetch('data/emblemas.json').catch(() => null),
-      fetch('data/campos.json').catch(() => null),
+      fetch('data/emblemas.json', { cache: 'no-cache' }).catch(() => null),
+      fetch('data/campos.json', { cache: 'no-cache' }).catch(() => null),
       fetch('data/classificacao.json', { cache: 'no-cache' }).catch(() => null),
       fetch('data/resultados.json', { cache: 'no-cache' }).catch(() => null),
     ]);
