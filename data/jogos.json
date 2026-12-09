@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-12-02T13:48:25.048Z",
+  "atualizado": "2026-12-09T15:50:00.000Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -284,7 +284,7 @@
       "fora": "Anadia FC",
       "emCasa": false,
       "adversario": "SC Alba",
-      "resultado": null,
+      "resultado": "0-10",
       "local": "Estádio Munic Antº Augusto Martins Pereira",
       "origem": "fpf",
       "localidade": "Albergaria A Velha"
