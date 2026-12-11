@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-12-09T15:50:00.000Z",
+  "atualizado": "2026-12-11T09:45:00.000Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -323,8 +323,8 @@
       "id": "A-13",
       "equipa": "A",
       "jornada": 13,
-      "data": "2026-12-20",
-      "hora": "09:00",
+      "data": "2026-12-19",
+      "hora": "11:00",
       "casa": "Recreio Desp. Águeda",
       "fora": "Anadia FC",
       "emCasa": false,
