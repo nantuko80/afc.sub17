@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T15:50:00.000Z",
+  "atualizado": "2026-12-16T14:40:00.000Z",
   "equipas": {
     "A": {
       "jornadas": {
@@ -101,6 +101,15 @@
           {"data":"2026-12-06","casa":"Juveforce - ADC Ponte Vagos","fora":"AD Taboeira \"B\"","resultado":"1-2"},
           {"data":"2026-12-06","casa":"SC Alba","fora":"Anadia FC","resultado":"0-10"},
           {"data":"2026-12-06","casa":"AA Avanca","fora":"GDR Soutelo","resultado":"2-4"}
+        ],
+        "12": [
+          {"data":"2026-12-12","casa":"Anadia FC","fora":"GD Gafanha \"B\"","resultado":"1-0"},
+          {"data":"2026-12-12","casa":"AD Taboeira \"B\"","fora":"Severfintas","resultado":"1-0"},
+          {"data":"2026-12-13","casa":"CD Estarreja","fora":"Juveforce - ADC Ponte Vagos","resultado":"1-0"},
+          {"data":"2026-12-13","casa":"AD Valonguense","fora":"AA Avanca","resultado":"2-4"},
+          {"data":"2026-12-13","casa":"CD Luso","fora":"SC Alba","resultado":"3-2"},
+          {"data":"2026-12-13","casa":"Casa Benfica Em Albergaria-A-Velha","fora":"Recreio Desp. Águeda","resultado":"0-3"},
+          {"data":"2026-12-13","casa":"GDR Soutelo","fora":"SC Vista Alegre \"B\"","resultado":"1-2"}
         ]
       }
     },

@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-12-11T09:45:00.000Z",
+  "atualizado": "2026-12-16T14:40:00.000Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -299,7 +299,7 @@
       "fora": "GD Gafanha \"B\"",
       "emCasa": true,
       "adversario": "GD Gafanha \"B\"",
-      "resultado": null,
+      "resultado": "1-0",
       "local": "Campo Dr. Pequito Rebelo",
       "origem": "fpf",
       "localidade": "Anadia"
