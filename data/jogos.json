@@ -1,6 +1,6 @@
 {
   "epoca": "2026/27",
-  "atualizado": "2026-12-16T14:40:00.000Z",
+  "atualizado": "2026-12-16T14:45:00.000Z",
   "fonte": "https://resultados.fpf.pt",
   "equipas": {
     "A": {
@@ -314,7 +314,7 @@
       "fora": "Cl. Estrela Azul",
       "emCasa": true,
       "adversario": "Cl. Estrela Azul",
-      "resultado": null,
+      "resultado": "4-0",
       "local": "Campo do Complexo Desportivo de Anadia",
       "localidade": "Anadia",
       "origem": "pdf"

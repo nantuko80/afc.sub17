@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T14:40:00.000Z",
+  "atualizado": "2026-12-16T14:45:00.000Z",
   "equipas": {
     "A": {
       "jornadas": {
@@ -178,6 +178,14 @@
           {"data":"2026-11-22","casa":"SC Fermentelos","fora":"Oliveira Bairro SC \"B\"","resultado":"0-4"},
           {"data":"2026-11-22","casa":"GD Mealhada","fora":"GD Águas Boas","resultado":"4-0"},
           {"data":"2026-11-22","casa":"FC Vaguense","fora":"ARC Barroca","resultado":"2-1"}
+        ],
+        "10": [
+          {"data":"2026-12-12","casa":"Gverreiros do Futuro de Vale Domingos \"B\"","fora":"ARC Barroca","resultado":"4-0"},
+          {"data":"2026-12-12","casa":"Liga Amigos Aguada Cima","fora":"Oliveira Bairro SC \"B\"","resultado":"1-4"},
+          {"data":"2026-12-13","casa":"SC Fermentelos","fora":"UD Mourisquense","resultado":"0-4"},
+          {"data":"2026-12-13","casa":"GD Mealhada","fora":"GD Eixense","resultado":"6-0"},
+          {"data":"2026-12-13","casa":"FC Vaguense","fora":"GD Águas Boas","resultado":"9-1"},
+          {"data":"2026-12-13","casa":"Anadia FC \"B\"","fora":"Cl. Estrela Azul","resultado":"4-0"}
         ]
       }
     }
